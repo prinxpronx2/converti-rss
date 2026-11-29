@@ -8,7 +8,13 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>it</language>
-    <lastBuildDate>Sat, 28 Nov 2026 19:03:13 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 00:45:23 +0000</lastBuildDate>
+    <item>
+      <title>Serie A, domani all’Olimpico c’è Roma-Monza. I bus per lo stadio</title>
+      <link>https://romamobilita.it/primo-piano/serie-a-domenica-allolimpico-ce-roma-monza-i-bus-per-lo-stadio/</link>
+      <description>Previsti divieti di sosta ad ampio raggio nell'area del Foro Italico</description>
+      <pubDate>Sat, 28 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
     <item>
       <title>Risorse per Roma, nuova sede operativa per la gestione della rete viaria</title>
       <link>https://romamobilita.it/primo-piano/risorse-per-roma-nuova-sede-operativa-per-la-gestione-della-rete-viaria/</link>
@@ -32,12 +38,6 @@
       <link>https://romamobilita.it/primo-piano/pineta-sacchetti-la-pista-ciclabile-sara-modificata-lavori-al-via-entro-lestate-2027/</link>
       <description>Le novità illustrate durante la seduta delle Commissioni Lavori Pubblici e Mobilità</description>
       <pubDate>Fri, 27 Nov 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Serie A, domenica all’Olimpico c’è Roma-Monza. I bus per lo stadio</title>
-      <link>https://romamobilita.it/primo-piano/serie-a-domenica-allolimpico-ce-roma-monza-i-bus-per-lo-stadio/</link>
-      <description>Previsti divieti di sosta ad ampio raggio nell'area del Foro Italico</description>
-      <pubDate>Thu, 26 Nov 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>Mobilità sharing, prosegue la crescita dei noleggi di bici e monopattini</title>
@@ -118,12 +118,6 @@
       <pubDate>Sun, 08 Nov 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>Sicurezza stradale, a Barcellona premiato il programma FIA sperimentato a Roma</title>
-      <link>https://romamobilita.it/primo-piano/sicurezza-stradale-a-barcellona-premiato-il-programma-fia-sperimentato-a-roma/</link>
-      <description>Utilizzato sull'incrocio tra viale dell’Oceano Atlantico, viale dell’Oceano Pacifico e via Cristoforo Colombo</description>
-      <pubDate>Thu, 05 Nov 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
       <title>Ciclabili, completata la nuova Piramide – Porta Metronia progettata da Rsm</title>
       <link>https://romamobilita.it/primo-piano/ciclabili-completata-la-nuova-piramide-porta-metronia-progettata-da-rsm/</link>
       <description>Finanziata nell'ambito delle risorse Pnrr dedicate al rafforzamento della mobilità ciclistica</description>
@@ -148,12 +142,6 @@
       <pubDate>Thu, 29 Oct 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>Trasporto scolastico 2026/27, iscrizioni di nuovo possibili</title>
-      <link>https://romamobilita.it/primo-piano/trasporto-scolastico-2026-27-iscrizioni-di-nuovo-possibili-dal-27-ottobre/</link>
-      <description>Domande solo on line</description>
-      <pubDate>Tue, 27 Oct 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
       <title>Inaugurato il nuovo itinerario ciclopedonale “Viadotto dei Presidenti”</title>
       <link>https://romamobilita.it/primo-piano/inaugurato-il-nuovo-itinerario-ciclopedonale-viadotto-dei-presidenti/</link>
       <description>Un tracciato di 2,7 km che recupera una vecchia infrastruttura abbandonata</description>
@@ -169,6 +157,12 @@
       <title>Atac, pubblicate due gare per rafforzare il decoro nelle metropolitane</title>
       <link>https://romamobilita.it/primo-piano/atac-pubblicate-due-gare-per-rafforzare-il-decoro-nelle-metropolitane/</link>
       <description>Obiettivo preservare il patrimonio pubblico</description>
+      <pubDate>Tue, 27 Oct 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Trasporto scolastico 2026/27, iscrizioni di nuovo possibili</title>
+      <link>https://romamobilita.it/primo-piano/trasporto-scolastico-2026-27-iscrizioni-di-nuovo-possibili-dal-27-ottobre/</link>
+      <description>Domande solo on line</description>
       <pubDate>Tue, 27 Oct 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
@@ -224,6 +218,12 @@
       <link>https://romamobilita.it/primo-piano/corso-francia-patane-in-corso-il-posizionamento-dei-primi-autovelox/</link>
       <description>L'attivazione dopo il via libera del Mit</description>
       <pubDate>Sun, 04 Oct 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Centro, la nuova passeggiata archeologica si completerà nel 2027</title>
+      <link>https://romamobilita.it/primo-piano/centro-la-nuova-passeggiata-archeologica-si-completera-nel-2027/</link>
+      <description>Il punto sul progetto CArMe</description>
+      <pubDate>Fri, 02 Oct 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
