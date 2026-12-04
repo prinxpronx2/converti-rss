@@ -8,14 +8,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>it</language>
-    <lastBuildDate>Fri, 04 Dec 2026 05:00:19 +0000</lastBuildDate>
-    <item>
-      <title>Evento per la Vespa e un corteo. Gli appuntamenti del fine settimana</title>
-      <link>https://romamobilita.it/comunicato/evento-per-la-vespa-e-un-corteo-gli-appuntamenti-del-fine-settimana/</link>
-      <description>Domani, dalle 6 alle 12,30, è in programma un evento per celebrare gli 80 anni della Vespa. Saranno momentaneamente chiuse al transito viale delle Terme di Caracalla, piazzale di Porta Capena, via di San Gregorio, via Celio Vibenna, piazza del Colosseo, via dei Fori Imperiali, piazza Venezia, via San Venanzio, via del Teatro Marcello, via Petroselli, piazza Bocca della Verità, via della Greca, via del Circo Massimo, viale Aventino, viale Baccelli, largo delle Terme di Caracalla. Possibili brevi stop o deviazioni per i bus. Domenica, dalle 8 alle 13, sfilerà un corteo che, partendo da piazza Vittorio (tra via Napoleone III e via dello Statuto), giungerà in via dei Fori Imperiali (100 metri prima di via di S. Pietro in Carcere) percorrendo via dello Statuto, piazza Santa Maria Maggiore, via Liberiana, piazza dell’Esquilino e via Cavour. Possibili deviazioni o brevi stop per i bus. Ulteriori dettagli e aggiornamenti su romamobilita.it</description>
-      <guid isPermaLink="false">https://romamobilita.it/comunicato/evento-per-la-vespa-e-un-corteo-gli-appuntamenti-del-fine-settimana/</guid>
-      <pubDate>Tue, 30 Jun 2026 00:00:00 +0000</pubDate>
-    </item>
+    <lastBuildDate>Fri, 04 Dec 2026 14:00:46 +0000</lastBuildDate>
     <item>
       <title>Stasera sciopero per 045 e 773. Domani sera agitazione su intera rete Atac di superficie</title>
       <link>https://romamobilita.it/comunicato/stasera-sciopero-per-045-e-773-domani-sera-agitazione-su-intera-rete-atac-di-superficie/</link>
@@ -218,6 +211,13 @@
       <description>Domani, dalle 14,30 alle 20, un corteo sfilerà da piazza della Repubblica a piazzale Ostiense nell’ambito delle iniziative della Giornata internazionale per l’eliminazione della violenza contro le donne. Il percorso della manifestazione attraverserà viale Luigi Einaudi, piazza dei Cinquecento, via Cavour, piazza dell’Esquilino, via dei Fori Imperiali, piazza del Colosseo, via Celio Vibenna, via di San Gregorio, il Circo Massimo, viale Aventino e viale della Piramide Cestia. Possibili deviazioni o brevi stop per il trasporto pubblico.</description>
       <guid isPermaLink="false">https://romamobilita.it/comunicato/centro-domani-pomeriggio-corteo-da-repubblica-a-ostiense/</guid>
       <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Sciopero generale nazionale, aperta la metro B/B1, chiuse linee A e C</title>
+      <link>https://romamobilita.it/comunicato/sciopero-generale-nazionale-aperta-la-metro-b-b1-chiuse-linee-a-e-c/</link>
+      <description>E’ in corso lo sciopero generale nazionale. Ecco la situazione sulla rete romana del trasporto pubblico. -metro A: chiusa -metro B/B1: attive con riduzione di corse -metro C: chiusa -Superficie: possibili riduzioni di corse o interruzioni sino alle 17</description>
+      <guid isPermaLink="false">https://romamobilita.it/comunicato/sciopero-generale-nazionale-aperta-la-metro-b-b1-chiuse-linee-a-e-c/</guid>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
