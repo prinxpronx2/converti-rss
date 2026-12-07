@@ -8,7 +8,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>it</language>
-    <lastBuildDate>Sun, 06 Dec 2026 19:03:16 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 01:24:13 +0000</lastBuildDate>
     <item>
       <title>Ponte Matteotti, conclusa la seconda fase di lavori. Ripristinati i normali percorsi delle linee bus</title>
       <link>https://romamobilita.it/primo-piano/ponte-matteotti-ripristinate-linee-bus/</link>
@@ -16,15 +16,9 @@
       <pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>Domeniche ecologiche, oggi il secondo appuntamento di stagione</title>
-      <link>https://romamobilita.it/primo-piano/domeniche-ecologiche-in-arrivo-il-secondo-appuntamento-di-stagione/</link>
-      <description>Divieto di circolazione nella Fascia Verde dalle 7,30 alle 12,30 e dalle 17,30 alle 20,30</description>
-      <pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
       <title>Festività 2026, il piano della mobilità fino al 6 gennaio</title>
       <link>https://romamobilita.it/primo-piano/festivita-2026-il-piano-della-mobilita-dal-5-dicembre/</link>
-      <description>Da sabato 5 dicembre alla Befana. Potenziate le linee metro al sabato e nei festivi. Ztl diurne Centro e Tridente</description>
+      <description>Potenziate le linee metro al sabato e nei festivi. Ztl diurne Centro e Tridente chiuse dalle 6.30 alle 20</description>
       <pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
@@ -154,15 +148,15 @@
       <pubDate>Sat, 31 Oct 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>Incroci stradali più pericolosi, prosegue il progetto per la messa in sicurezza dei “black point”</title>
-      <link>https://romamobilita.it/primo-piano/progetto-black-point-vanno-avanti-gli-interventi-di-messa-in-sicurezza-degli-incroci-stradali-piu-pericolosi/</link>
-      <description>Intanto in città diminuiscono gli incidenti stradali mortali</description>
-      <pubDate>Thu, 29 Oct 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
       <title>Ztl Fascia Verde, prorogate le limitazioni già esistenti anche per il 2026/2027</title>
       <link>https://romamobilita.it/primo-piano/ztl-fascia-verde-prorogate-le-limitazioni-gia-esistenti-anche-per-il-2026-2027/</link>
       <description>Pubblicata l'ordinanza con divieti e deroghe</description>
+      <pubDate>Thu, 29 Oct 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Incroci stradali più pericolosi, prosegue il progetto per la messa in sicurezza dei “black point”</title>
+      <link>https://romamobilita.it/primo-piano/progetto-black-point-vanno-avanti-gli-interventi-di-messa-in-sicurezza-degli-incroci-stradali-piu-pericolosi/</link>
+      <description>Intanto in città diminuiscono gli incidenti stradali mortali</description>
       <pubDate>Thu, 29 Oct 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
@@ -223,6 +217,12 @@
       <title>All’Amerigo Vespucci terzo appuntamento con “Flexiamoci”</title>
       <link>https://romamobilita.it/primo-piano/allamerigo-vespucci-terzo-appuntamento-con-flexiamoci/</link>
       <description>Prosegue la campagna Rsm per diffondere la sicurezza stradale nelle scuole</description>
+      <pubDate>Tue, 13 Oct 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>“Roma corre in bici”, più si pedala più si guadagna. Molte adesioni nelle prime settimane</title>
+      <link>https://romamobilita.it/primo-piano/numeri-di-grande-rilievo-per-liniziativa-promossa-da-roma-capitale-roma-corre-in-bici/</link>
+      <description>Leggi di più</description>
       <pubDate>Tue, 13 Oct 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
