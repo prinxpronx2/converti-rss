@@ -8,21 +8,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>it</language>
-    <lastBuildDate>Mon, 07 Dec 2026 10:17:20 +0000</lastBuildDate>
-    <item>
-      <title>Stasera sciopero per 045 e 773. Domani sera agitazione su intera rete Atac di superficie</title>
-      <link>https://romamobilita.it/comunicato/stasera-sciopero-per-045-e-773-domani-sera-agitazione-su-intera-rete-atac-di-superficie/</link>
-      <description>Questa sera sciopero di 4 ore, dalle 20 alle 24, per le due linee Atac 045 e 773 indetto dai sindacati Cgil, Cisl, Uil e Faisa Cisal. Il resto della rete sarà regolarmente in servizio. Domani sera, invece, dalle 20,30 alle 0,30, l’agitazione riguarderà l’intera rete Atac di superficie. Le linee della metropolitana e quelle gestite da operatori private saranno regolarmente attive.</description>
-      <guid isPermaLink="false">https://romamobilita.it/comunicato/stasera-sciopero-per-045-e-773-domani-sera-agitazione-su-intera-rete-atac-di-superficie/</guid>
-      <pubDate>Tue, 30 Jun 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Rally di Roma Capitale, chiusure tra stasera e domenica</title>
-      <link>https://romamobilita.it/comunicato/rally-di-roma-capitale-chiusure-tra-stasera-e-domenica/</link>
-      <description>Stasera, dalle 20, nell’area del Parco di Traiano, è in programma il “Rally di Roma Capitale 2026”. La Premiazione è invece prevista domenica in via della Conciliazione. Fino alle 7 di domani saranno chiuse al traffico via degli Annibaldi e via Nicola Salvi. Dalle 16.30 alle 22 di domenica sarà chiusa via della Traspontina. Per quanto riguarda il concerto di Ultimo, in programma domani a Tor Vergata, il piano mobilità nel dettaglio è consultabile su romamobilita.it</description>
-      <guid isPermaLink="false">https://romamobilita.it/comunicato/rally-di-roma-capitale-chiusure-tra-stasera-e-domenica/</guid>
-      <pubDate>Mon, 06 Jul 2026 00:00:00 +0000</pubDate>
-    </item>
+    <lastBuildDate>Mon, 07 Dec 2026 23:57:48 +0000</lastBuildDate>
     <item>
       <title>Roma Servizi per la Mobilità, bilancio 2025 in utile per 649.066 euro</title>
       <link>https://romamobilita.it/comunicato/roma-servizi-per-la-mobilita-bilancio-2025-in-utile-per-649-066-euro/</link>
@@ -218,6 +204,20 @@
       <description>E’ in corso lo sciopero generale nazionale. Ecco la situazione sulla rete romana del trasporto pubblico. -metro A: chiusa -metro B/B1: attive con riduzione di corse -metro C: chiusa -Superficie: possibili riduzioni di corse o interruzioni sino alle 17</description>
       <guid isPermaLink="false">https://romamobilita.it/comunicato/sciopero-generale-nazionale-aperta-la-metro-b-b1-chiuse-linee-a-e-c/</guid>
       <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Sciopero generale, adesione del personale Atac al 27,5%</title>
+      <link>https://romamobilita.it/comunicato/sciopero-generale-adesione-del-personale-atac-al-275/</link>
+      <description>L’adesione del personale Atac allo sciopero generale nazionale, rilevata in mattinata, è stata pari al 27,5%</description>
+      <guid isPermaLink="false">https://romamobilita.it/comunicato/sciopero-generale-adesione-del-personale-atac-al-275/</guid>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Sciopero generale, ultima frazione. La situazione sulla rete del trasporto</title>
+      <link>https://romamobilita.it/comunicato/sciopero-generale-ultima-frazione-la-situazione-sulla-rete-del-trasporto/</link>
+      <description>Iniziata l’ultima frazione dello sciopero generale, ecco la situazione sulla rete romana: metro A: chiusa metro B/B1: attiva con riduzioni di corse metro C: attiva nella tratta Grotte Celoni&lt;-&gt;Colosseo superficie: possibili riduzioni di corse o interruzioni</description>
+      <guid isPermaLink="false">https://romamobilita.it/comunicato/sciopero-generale-ultima-frazione-la-situazione-sulla-rete-del-trasporto/</guid>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>

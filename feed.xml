@@ -8,7 +8,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>it</language>
-    <lastBuildDate>Mon, 07 Dec 2026 10:16:48 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 23:57:11 +0000</lastBuildDate>
     <item>
       <title>Ponte Matteotti, conclusa la seconda fase di lavori. Ripristinati i normali percorsi delle linee bus</title>
       <link>https://romamobilita.it/primo-piano/ponte-matteotti-ripristinate-linee-bus/</link>
@@ -18,18 +18,18 @@
     <item>
       <title>Festività 2026, il piano della mobilità fino al 6 gennaio</title>
       <link>https://romamobilita.it/primo-piano/festivita-2026-il-piano-della-mobilita-dal-5-dicembre/</link>
-      <description>Potenziate le linee metro al sabato e nei festivi. Ztl diurne Centro e Tridente chiuse dalle 6.30 alle 20</description>
+      <description>Potenziate le linee metro al sabato e nei festivi. Ztl diurne Centro e Tridente da oggi chiuse dalle 6.30 alle</description>
       <pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>Champions League all’Olimpico, l’8 dicembre metro sino all’1.30</title>
+      <title>Champions League all’Olimpico, domani metro sino all’1.30</title>
       <link>https://romamobilita.it/primo-piano/champions-league-allolimpico-l8-dicembre-metro-sino-all1-30/</link>
-      <description>Trasporti gratis con il Mobility Pass per i possessori del biglietto per Roma-Sporting Lisbona</description>
+      <description>Navetta bus speciale Ottaviano-Bainsizza. Trasporti gratis con il Mobility Pass per i possessori del biglietto per Roma-Sporting Lisbona</description>
       <pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>Via Nola, fino al 9 dicembre chiuso tratto Castrense-Santa Croce in Gerusalemme</title>
-      <link>https://romamobilita.it/primo-piano/via-nola-dal-4-al-9-dicembre-chiuso-tratto-castrense-santa-croce-in-gerusalemme/</link>
+      <title>Lavori in via Nola,  chiuso tratto viale Carlo Felice-Castrense</title>
+      <link>https://romamobilita.it/primo-piano/via-nola-chiuso-tratto-castrense-santa-croce-in-gerusalemme/</link>
       <description>Per i lavori sulla rete idrica dell'Esquilino</description>
       <pubDate>Sat, 05 Dec 2026 00:00:00 +0000</pubDate>
     </item>
@@ -74,6 +74,12 @@
       <link>https://romamobilita.it/primo-piano/nuove-preferenziali-metro-d-tram-togliatti-e-tvail-campidoglio-accelera-sulla-mobilita-sostenibile/</link>
       <description>L'assessore Patané fa il punto sui vari progetti</description>
       <pubDate>Wed, 25 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Tra Porta Maggiore e Valle Giulia tram di nuovo in servizio</title>
+      <link>https://romamobilita.it/primo-piano/rete-tram-da-23-novembre-ripreso-il-servizio-tra-porta-maggiore-e-valle-giulia/</link>
+      <description>La linea 3 viaggia su rotaia lungo l'intero percorso. Parziale ripristino per la 19</description>
+      <pubDate>Tue, 24 Nov 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>Tra Porta Maggiore e Valle Giulia tram di nuovo in servizio</title>
@@ -148,15 +154,15 @@
       <pubDate>Sat, 31 Oct 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>Ztl Fascia Verde, prorogate le limitazioni già esistenti anche per il 2026/2027</title>
-      <link>https://romamobilita.it/primo-piano/ztl-fascia-verde-prorogate-le-limitazioni-gia-esistenti-anche-per-il-2026-2027/</link>
-      <description>Pubblicata l'ordinanza con divieti e deroghe</description>
-      <pubDate>Thu, 29 Oct 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
       <title>Incroci stradali più pericolosi, prosegue il progetto per la messa in sicurezza dei “black point”</title>
       <link>https://romamobilita.it/primo-piano/progetto-black-point-vanno-avanti-gli-interventi-di-messa-in-sicurezza-degli-incroci-stradali-piu-pericolosi/</link>
       <description>Intanto in città diminuiscono gli incidenti stradali mortali</description>
+      <pubDate>Thu, 29 Oct 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Ztl Fascia Verde, prorogate le limitazioni già esistenti anche per il 2026/2027</title>
+      <link>https://romamobilita.it/primo-piano/ztl-fascia-verde-prorogate-le-limitazioni-gia-esistenti-anche-per-il-2026-2027/</link>
+      <description>Pubblicata l'ordinanza con divieti e deroghe</description>
       <pubDate>Thu, 29 Oct 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
@@ -217,12 +223,6 @@
       <title>All’Amerigo Vespucci terzo appuntamento con “Flexiamoci”</title>
       <link>https://romamobilita.it/primo-piano/allamerigo-vespucci-terzo-appuntamento-con-flexiamoci/</link>
       <description>Prosegue la campagna Rsm per diffondere la sicurezza stradale nelle scuole</description>
-      <pubDate>Tue, 13 Oct 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>“Roma corre in bici”, più si pedala più si guadagna. Molte adesioni nelle prime settimane</title>
-      <link>https://romamobilita.it/primo-piano/numeri-di-grande-rilievo-per-liniziativa-promossa-da-roma-capitale-roma-corre-in-bici/</link>
-      <description>Leggi di più</description>
       <pubDate>Tue, 13 Oct 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
