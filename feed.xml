@@ -8,7 +8,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>it</language>
-    <lastBuildDate>Wed, 16 Dec 2026 12:50:42 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 21:31:13 +0000</lastBuildDate>
     <item>
       <title>Clicbus, a regime il servizio a chiamata. Modifiche su nove linee ordinarie</title>
       <link>https://romamobilita.it/primo-piano/clicbus-entra-a-regime-dal-14-dicembre-novita-su-nove-linee/</link>
@@ -74,6 +74,12 @@
       <link>https://romamobilita.it/primo-piano/metro-c-la-stazione-colosseo-fori-imperiali-vince-il-prix-versailles-2026/</link>
       <description>Consegnato nella sede Unesco a Parigi. L'archeostazione premiata come la più bella del mondo</description>
       <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Anci boccia il nuovo Codice della Strada:”Sulla mobilità rispettare autonomia dei Comuni”</title>
+      <link>https://romamobilita.it/primo-piano/anci-boccia-il-nuovo-codice-della-stradasulla-mobilita-rispettare-autonomia-dei-comuni/</link>
+      <description>Il no ribadito dopo la Conferenza unificata dedicata al provvedimento</description>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>Anci boccia il nuovo Codice della Strada:”Sulla mobilità rispettare autonomia dei Comuni”</title>
@@ -217,12 +223,6 @@
       <title>Incroci stradali più pericolosi, prosegue il progetto per la messa in sicurezza dei “black point”</title>
       <link>https://romamobilita.it/primo-piano/progetto-black-point-vanno-avanti-gli-interventi-di-messa-in-sicurezza-degli-incroci-stradali-piu-pericolosi/</link>
       <description>Intanto in città diminuiscono gli incidenti stradali mortali</description>
-      <pubDate>Thu, 29 Oct 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Ztl Fascia Verde, prorogate le limitazioni già esistenti anche per il 2026/2027</title>
-      <link>https://romamobilita.it/primo-piano/ztl-fascia-verde-prorogate-le-limitazioni-gia-esistenti-anche-per-il-2026-2027/</link>
-      <description>Pubblicata l'ordinanza con divieti e deroghe</description>
       <pubDate>Thu, 29 Oct 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
