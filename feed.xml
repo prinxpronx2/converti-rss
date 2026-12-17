@@ -8,29 +8,29 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>it</language>
-    <lastBuildDate>Thu, 17 Dec 2026 08:43:24 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 15:38:18 +0000</lastBuildDate>
     <item>
       <title>Centro storico, dalla Giunta ok alla pedonalizzazione di piazza Mignanelli</title>
       <link>https://romamobilita.it/primo-piano/centro-storico-dalla-giunta-ok-alla-pedonalizzazione-di-piazza-mignanelli/</link>
       <description>Prevista anche la riqualificazione di piazza di Spagna</description>
-      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Clicbus, a regime il servizio a chiamata. Modifiche su nove linee ordinarie</title>
-      <link>https://romamobilita.it/primo-piano/clicbus-entra-a-regime-dal-14-dicembre-novita-su-nove-linee/</link>
-      <description>Tutti i cambiamenti in vigore</description>
-      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>Roma-Fiumicino e viadotto della Magliana, limitazioni al transito per i mezzi sopra le 3,5 tonnellate</title>
       <link>https://romamobilita.it/primo-piano/roma-fiumicino-e-viadotto-della-magliana-alcune-limitazioni-al-transito-per-i-mezzi-sopra-le-35-tonnellate/</link>
       <description>Il divieto è stato adottato in via precauzionale</description>
-      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>A pedali tra la dorsale del Tevere e l’ex Mattatoio: inaugurata a Testaccio una nuova pista ciclopedonale</title>
       <link>https://romamobilita.it/primo-piano/a-pedali-tra-la-dorsale-del-tevere-e-lex-mattatoio-inaugurata-a-testaccio-una-nuova-pista-ciclopedonale/</link>
       <description>Lunga 550 metri e finanziata con 1,3 milioni di euro</description>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Clicbus, a regime il servizio a chiamata. Modifiche su nove linee ordinarie</title>
+      <link>https://romamobilita.it/primo-piano/clicbus-entra-a-regime-dal-14-dicembre-novita-su-nove-linee/</link>
+      <description>Tutti i cambiamenti in vigore</description>
       <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
@@ -74,6 +74,12 @@
       <link>https://romamobilita.it/primo-piano/via-galba-aperto-il-nuovo-parcheggio-da-105-posti-auto/</link>
       <description>Un investimento di oltre 525mila euro. Con il progetto anche nuove alberature e aree verdi</description>
       <pubDate>Sun, 13 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Metro C, la stazione Colosseo/Fori Imperiali vince il Prix Versailles 2026</title>
+      <link>https://romamobilita.it/primo-piano/metro-c-la-stazione-colosseo-fori-imperiali-vince-il-prix-versailles-2026/</link>
+      <description>Consegnato nella sede Unesco a Parigi. L'archeostazione premiata come la più bella del mondo</description>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>Metro C, la stazione Colosseo/Fori Imperiali vince il Prix Versailles 2026</title>
@@ -218,12 +224,6 @@
       <link>https://romamobilita.it/primo-piano/a-vigna-pia-realizzata-una-strada-scolastica-con-pavimentazioni-e-vernici-mangia-smog/</link>
       <description>Nell'XI Municipio progetto pilota per migliorare la qualità dell'aria</description>
       <pubDate>Sat, 31 Oct 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Incroci stradali più pericolosi, prosegue il progetto per la messa in sicurezza dei “black point”</title>
-      <link>https://romamobilita.it/primo-piano/progetto-black-point-vanno-avanti-gli-interventi-di-messa-in-sicurezza-degli-incroci-stradali-piu-pericolosi/</link>
-      <description>Intanto in città diminuiscono gli incidenti stradali mortali</description>
-      <pubDate>Thu, 29 Oct 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
