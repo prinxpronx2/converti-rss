@@ -8,7 +8,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>it</language>
-    <lastBuildDate>Fri, 18 Dec 2026 10:43:13 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 16:37:50 +0000</lastBuildDate>
     <item>
       <title>Centro storico, dalla Giunta ok alla pedonalizzazione di piazza Mignanelli</title>
       <link>https://romamobilita.it/primo-piano/centro-storico-dalla-giunta-ok-alla-pedonalizzazione-di-piazza-mignanelli/</link>
@@ -62,6 +62,18 @@
       <link>https://romamobilita.it/primo-piano/sicurezza-stradale-siglato-il-protocollo-dintesa-ruote-ferme-pedoni-salvi/</link>
       <description>Reinserimento sociale per 60 imputati di reati stradali. Diventeranno "assistenti pedonali"</description>
       <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Più sicurezza per la rete Atac: circa 4 milioni di euro per proteggere stazioni e rimesse</title>
+      <link>https://romamobilita.it/primo-piano/piu-sicurezza-per-la-rete-atac-circa-4-milioni-di-euro-per-proteggere-stazioni-e-rimesse/</link>
+      <description>Pubblicata la gara, offerte entro il 29 gennaio 2027</description>
+      <pubDate>Sun, 13 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Via Galba, aperto il nuovo parcheggio da 105 posti auto</title>
+      <link>https://romamobilita.it/primo-piano/via-galba-aperto-il-nuovo-parcheggio-da-105-posti-auto/</link>
+      <description>Un investimento di oltre 525mila euro. Con il progetto anche nuove alberature e aree verdi</description>
+      <pubDate>Sun, 13 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>Raccordo Anulare, interventi notturni e chiusure all’altezza dell’Appia</title>
@@ -212,18 +224,6 @@
       <link>https://romamobilita.it/primo-piano/bici-e-monopattini-sharing-verso-il-nuovo-affidamento-nove-grandi-aziende-per-la-selezione/</link>
       <description>Gualtieri alla famiglia del fisico investito: una commissione di esperti valuterà vantaggi e svantaggi di eliminare il noleggio</description>
       <pubDate>Sun, 08 Nov 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Ciclabili, completata la nuova Piramide – Porta Metronia progettata da Rsm</title>
-      <link>https://romamobilita.it/primo-piano/ciclabili-completata-la-nuova-piramide-porta-metronia-progettata-da-rsm/</link>
-      <description>Finanziata nell'ambito delle risorse Pnrr dedicate al rafforzamento della mobilità ciclistica</description>
-      <pubDate>Tue, 03 Nov 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>A Vigna Pia realizzata una strada scolastica con pavimentazioni e vernici mangia smog</title>
-      <link>https://romamobilita.it/primo-piano/a-vigna-pia-realizzata-una-strada-scolastica-con-pavimentazioni-e-vernici-mangia-smog/</link>
-      <description>Nell'XI Municipio progetto pilota per migliorare la qualità dell'aria</description>
-      <pubDate>Sat, 31 Oct 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
