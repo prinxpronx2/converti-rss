@@ -8,7 +8,19 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>it</language>
-    <lastBuildDate>Sat, 19 Dec 2026 05:35:48 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 11:32:21 +0000</lastBuildDate>
+    <item>
+      <title>Atac, in servizio i primi nove conducenti formati direttamente dall’azienda</title>
+      <link>https://romamobilita.it/primo-piano/atac-in-servizio-i-primi-nove-conducenti-formati-direttamente-dallazienda/</link>
+      <description>Altri 134 candidati stanno completando il percorso Academy</description>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Via Nola,  riaperto tratto viale Carlo Felice-Castrense</title>
+      <link>https://romamobilita.it/primo-piano/via-nola-chiuso-tratto-castrense-santa-croce-in-gerusalemme/</link>
+      <description>Per i lavori sulla rete idrica dell'Esquilino</description>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
     <item>
       <title>Centro storico, dalla Giunta ok alla pedonalizzazione di piazza Mignanelli</title>
       <link>https://romamobilita.it/primo-piano/centro-storico-dalla-giunta-ok-alla-pedonalizzazione-di-piazza-mignanelli/</link>
@@ -16,7 +28,7 @@
       <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>Domani all’Olimpico c’è Roma-Juve, il piano viabilità e trasporti</title>
+      <title>All’Olimpico c’è Roma-Juve, il piano viabilità e trasporti</title>
       <link>https://romamobilita.it/primo-piano/sabato-allolimpico-ce-roma-juve-il-piano-viabilita-e-trasporti/</link>
       <description>Ecco le linee del Tpl che raggiungono l'area del Foro Italico</description>
       <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
@@ -58,18 +70,6 @@
       <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>Clicbus, a regime il servizio a chiamata. Modifiche su nove linee ordinarie</title>
-      <link>https://romamobilita.it/primo-piano/clicbus-entra-a-regime-dal-14-dicembre-novita-su-nove-linee/</link>
-      <description>Tutti i cambiamenti in vigore</description>
-      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Festività 2026, il piano della mobilità fino al 6 gennaio</title>
-      <link>https://romamobilita.it/primo-piano/festivita-2026-il-piano-della-mobilita-dal-5-dicembre/</link>
-      <description>Ztl di Centro e Tridente in funzione dalle 6.30 alle 20. Tre linee gratuite</description>
-      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
       <title>Clima, a Roma il voto massimo per l’impegno ambientale</title>
       <link>https://romamobilita.it/primo-piano/clima-a-roma-il-voto-massimo-per-limpegno-ambientale/</link>
       <description>Valutazione "A" per il 2026 dal Carbon Disclosure Project. Insieme con quattro capitali europee e unica città italiana</description>
@@ -79,6 +79,18 @@
       <title>Sicurezza stradale, siglato il protocollo d’intesa “Ruote ferme, pedoni salvi”</title>
       <link>https://romamobilita.it/primo-piano/sicurezza-stradale-siglato-il-protocollo-dintesa-ruote-ferme-pedoni-salvi/</link>
       <description>Reinserimento sociale per 60 imputati di reati stradali. Diventeranno "assistenti pedonali"</description>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Clicbus, a regime il servizio a chiamata. Modifiche su nove linee ordinarie</title>
+      <link>https://romamobilita.it/primo-piano/clicbus-entra-a-regime-dal-14-dicembre-novita-su-nove-linee/</link>
+      <description>Tutti i cambiamenti in vigore</description>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Festività 2026, il piano della mobilità fino al 6 gennaio</title>
+      <link>https://romamobilita.it/primo-piano/festivita-2026-il-piano-della-mobilita-dal-5-dicembre/</link>
+      <description>Ztl di Centro e Tridente in funzione dalle 6.30 alle 20. Tre linee gratuite</description>
       <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
@@ -104,12 +116,6 @@
       <link>https://romamobilita.it/primo-piano/anci-boccia-il-nuovo-codice-della-stradasulla-mobilita-rispettare-autonomia-dei-comuni/</link>
       <description>Il no ribadito dopo la Conferenza unificata dedicata al provvedimento</description>
       <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Lavori in via Nola,  chiuso tratto viale Carlo Felice-Castrense</title>
-      <link>https://romamobilita.it/primo-piano/via-nola-chiuso-tratto-castrense-santa-croce-in-gerusalemme/</link>
-      <description>Per i lavori sulla rete idrica dell'Esquilino</description>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>Agenzia spaziale europea e Atac insieme per l’uso dei dati satellitari al servizio del trasporto pubblico</title>
@@ -218,12 +224,6 @@
       <link>https://romamobilita.it/primo-piano/metro-a-presentato-il-nuovo-volto-della-stazione-lepanto/</link>
       <description>Ad arricchire il restyling, il progetto "L'albero delle identità"</description>
       <pubDate>Mon, 09 Nov 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Bici e monopattini sharing, verso il nuovo affidamento. Nove grandi aziende per la selezione</title>
-      <link>https://romamobilita.it/primo-piano/bici-e-monopattini-sharing-verso-il-nuovo-affidamento-nove-grandi-aziende-per-la-selezione/</link>
-      <description>Gualtieri alla famiglia del fisico investito: una commissione di esperti valuterà vantaggi e svantaggi di eliminare il noleggio</description>
-      <pubDate>Sun, 08 Nov 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
