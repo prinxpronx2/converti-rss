@@ -8,7 +8,13 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>it</language>
-    <lastBuildDate>Sat, 19 Dec 2026 20:01:48 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 23:16:56 +0000</lastBuildDate>
+    <item>
+      <title>All’Olimpico c’è Roma-Juve, il piano viabilità e trasporti</title>
+      <link>https://romamobilita.it/primo-piano/sabato-allolimpico-ce-roma-juve-il-piano-viabilita-e-trasporti/</link>
+      <description>Ecco le linee del Tpl che raggiungono l'area del Foro Italico</description>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
     <item>
       <title>Atac, in servizio i primi nove conducenti formati direttamente dall’azienda</title>
       <link>https://romamobilita.it/primo-piano/atac-in-servizio-i-primi-nove-conducenti-formati-direttamente-dallazienda/</link>
@@ -17,20 +23,14 @@
     </item>
     <item>
       <title>Via Nola,  riaperto tratto viale Carlo Felice-Castrense</title>
-      <link>https://romamobilita.it/primo-piano/via-nola-chiuso-tratto-castrense-santa-croce-in-gerusalemme/</link>
-      <description>Per i lavori sulla rete idrica dell'Esquilino</description>
+      <link>https://romamobilita.it/primo-piano/via-nola-riaperto-tratto-castrense-santa-croce-in-gerusalemme/</link>
+      <description>Per i lavori sulla rete idrica dell'Esquilino. Nei prossimi giorni cantiere su viale Castrense</description>
       <pubDate>Sat, 19 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>Centro storico, dalla Giunta ok alla pedonalizzazione di piazza Mignanelli</title>
       <link>https://romamobilita.it/primo-piano/centro-storico-dalla-giunta-ok-alla-pedonalizzazione-di-piazza-mignanelli/</link>
       <description>Prevista anche la riqualificazione di piazza di Spagna</description>
-      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>All’Olimpico c’è Roma-Juve, il piano viabilità e trasporti</title>
-      <link>https://romamobilita.it/primo-piano/sabato-allolimpico-ce-roma-juve-il-piano-viabilita-e-trasporti/</link>
-      <description>Ecco le linee del Tpl che raggiungono l'area del Foro Italico</description>
       <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
@@ -68,12 +68,6 @@
       <link>https://romamobilita.it/primo-piano/a-pedali-tra-la-dorsale-del-tevere-e-lex-mattatoio-inaugurata-a-testaccio-una-nuova-pista-ciclopedonale/</link>
       <description>Lunga 550 metri e finanziata con 1,3 milioni di euro</description>
       <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Clima, a Roma il voto massimo per l’impegno ambientale</title>
-      <link>https://romamobilita.it/primo-piano/clima-a-roma-il-voto-massimo-per-limpegno-ambientale/</link>
-      <description>Valutazione "A" per il 2026 dal Carbon Disclosure Project. Insieme con quattro capitali europee e unica città italiana</description>
-      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>Sicurezza stradale, siglato il protocollo d’intesa “Ruote ferme, pedoni salvi”</title>
@@ -224,6 +218,12 @@
       <link>https://romamobilita.it/primo-piano/metro-a-presentato-il-nuovo-volto-della-stazione-lepanto/</link>
       <description>Ad arricchire il restyling, il progetto "L'albero delle identità"</description>
       <pubDate>Mon, 09 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Bici e monopattini sharing, verso il nuovo affidamento. Nove grandi aziende per la selezione</title>
+      <link>https://romamobilita.it/primo-piano/bici-e-monopattini-sharing-verso-il-nuovo-affidamento-nove-grandi-aziende-per-la-selezione/</link>
+      <description>Gualtieri alla famiglia del fisico investito: una commissione di esperti valuterà vantaggi e svantaggi di eliminare il noleggio</description>
+      <pubDate>Sun, 08 Nov 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
