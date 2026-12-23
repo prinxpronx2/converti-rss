@@ -8,7 +8,13 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>it</language>
-    <lastBuildDate>Wed, 23 Dec 2026 07:39:04 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 15:31:36 +0000</lastBuildDate>
+    <item>
+      <title>Natale e Capodanno, gli orari del trasporto pubblico dalla Vigilia all’1 gennaio</title>
+      <link>https://romamobilita.it/primo-piano/festivita-2026-il-piano-della-mobilita-sino-al-6-gennaio/</link>
+      <description>Intanto prosegue il servizio delle tre linee gratuite Free1, Free2 e 100</description>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
     <item>
       <title>Atac, riapertura parziale per il parcheggio di Arco di Travertino</title>
       <link>https://romamobilita.it/primo-piano/atac-riapre-il-parcheggio-di-arco-di-travertino/</link>
@@ -20,12 +26,6 @@
       <link>https://romamobilita.it/primo-piano/tor-bella-monaca-partiti-i-lavori-per-la-riqualificazione-di-via-dellarcheologia/</link>
       <description>Tra gli obiettivi dell'intervento, la sicurezza stradale</description>
       <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Gli orari di Natale e il piano della mobilità fino al 6 gennaio</title>
-      <link>https://romamobilita.it/primo-piano/festivita-2026-il-piano-della-mobilita-sino-al-6-gennaio/</link>
-      <description>In strada tre linee bus gratuite. Ztl attiva in Centro, ma il 25 dicembre accesso libero</description>
-      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>Un nuovo ponte sul Tevere, al via il concorso internazionale</title>
@@ -44,6 +44,12 @@
       <link>https://romamobilita.it/primo-piano/via-nola-riaperto-tratto-castrense-santa-croce-in-gerusalemme/</link>
       <description>Per i lavori sulla rete idrica dell'Esquilino</description>
       <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Codice della Strada, il Consiglio di Stato conferma le criticità mosse da Anci</title>
+      <link>https://romamobilita.it/primo-piano/codice-della-strada-il-consiglio-di-stato-conferma-le-criticita-mosse-da-anci/</link>
+      <description>Nota congiunta degli assessori di otto grandi città: "Mai posto questione di parte, ma di sicurezza"</description>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>Centro storico, dalla Giunta ok alla pedonalizzazione di piazza Mignanelli</title>
@@ -218,12 +224,6 @@
       <link>https://romamobilita.it/primo-piano/cresce-la-rete-capitolina-di-piste-ciclabili-pronta-la-via-la-spezia-piazzale-prenestino/</link>
       <description>Tracciato da 1,2 km voluto da Roma Capitale su progetto di Rsm</description>
       <pubDate>Wed, 11 Nov 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Digitalizzazione dei biglietti, da Atac nuove card ricaricabili</title>
-      <link>https://romamobilita.it/primo-piano/verso-la-dematerializzazione-del-biglietto-da-atac-nuove-card-ricaricabili-per-viaggiare/</link>
-      <description>Disponibili nelle biglietterie di Lepanto, Ottaviano e Conca D'Oro</description>
-      <pubDate>Tue, 10 Nov 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
