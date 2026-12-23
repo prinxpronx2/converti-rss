@@ -8,7 +8,19 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>it</language>
-    <lastBuildDate>Wed, 23 Dec 2026 15:31:36 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 21:05:13 +0000</lastBuildDate>
+    <item>
+      <title>Sicurezza stradale, concluso l’intervento sul black point pedonale di via Cassia 1200</title>
+      <link>https://romamobilita.it/primo-piano/sicurezza-stradale-concluso-lintervento-sul-black-point-pedonale-di-via-cassia-1200/</link>
+      <description>Il cantiere, nel XV Municipio, ha interessato un tratto esterno al GRA</description>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Metro B, in servizio da lunedì il primo nuovo treno Hitachi</title>
+      <link>https://romamobilita.it/primo-piano/metro-b-in-servizio-da-lunedi-il-primo-nuovo-treno-hitachi/</link>
+      <description>Entro la fine del 2027 saranno operativi 9 convogli di ultima generazione</description>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
     <item>
       <title>Natale e Capodanno, gli orari del trasporto pubblico dalla Vigilia all’1 gennaio</title>
       <link>https://romamobilita.it/primo-piano/festivita-2026-il-piano-della-mobilita-sino-al-6-gennaio/</link>
@@ -46,6 +58,12 @@
       <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
+      <title>Capodanno al Circo Massimo, dalle 21 la festa per l’arrivo del 2027. Metro in servizio sino alle 2.30</title>
+      <link>https://romamobilita.it/primo-piano/capodanno-al-circo-massimo-dalle-21-la-festa-per-larrivo-del-2027-metro-in-servizio-sino-alle-2-30/</link>
+      <description>Orario lungo anche per tredici linee. Dalle 2.30 alle 8 in strada i bus di nMA, nMB/B1, nMC, nME</description>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <title>Codice della Strada, il Consiglio di Stato conferma le criticità mosse da Anci</title>
       <link>https://romamobilita.it/primo-piano/codice-della-strada-il-consiglio-di-stato-conferma-le-criticita-mosse-da-anci/</link>
       <description>Nota congiunta degli assessori di otto grandi città: "Mai posto questione di parte, ma di sicurezza"</description>
@@ -73,18 +91,6 @@
       <title>Lavori pubblici a Roma, circa 5 miliardi investiti in cinque anni</title>
       <link>https://romamobilita.it/primo-piano/lavori-pubblici-a-roma-circa-5-miliardi-investiti-in-cinque-anni/</link>
       <description>Il bilancio degli interventi nel corso degli Stati Generali in Campidoglio</description>
-      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Capodanno al Circo Massimo, dalle 21 la festa per l’arrivo del 2027. Metro in servizio sino alle 2.30</title>
-      <link>https://romamobilita.it/primo-piano/capodanno-al-circo-massimo-dalle-21-la-festa-per-larrivo-del-2027-metro-in-servizio-sino-alle-2-30/</link>
-      <description>Orario lungo anche per tredici linee. Dalle 2.30 alle 8 in strada i bus di nMA, nMB/B1, nMC, nME</description>
-      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Codice della Strada, il Consiglio di Stato conferma le criticità mosse da Anci</title>
-      <link>https://romamobilita.it/primo-piano/codice-della-strada-il-consiglio-di-stato-conferma-le-criticita-mosse-da-anci/</link>
-      <description>Nota congiunta degli assessori di otto grandi città: "Mai posto questione di parte, ma di sicurezza"</description>
       <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
@@ -218,12 +224,6 @@
       <link>https://romamobilita.it/primo-piano/manutenzioni-stradali-il-cronoprogramma-degli-interventi-di-risorse-per-roma/</link>
       <description>Cantieri in tutti i Municipi</description>
       <pubDate>Thu, 12 Nov 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Cresce la rete capitolina di piste ciclabili: pronta la via La Spezia-piazzale Prenestino</title>
-      <link>https://romamobilita.it/primo-piano/cresce-la-rete-capitolina-di-piste-ciclabili-pronta-la-via-la-spezia-piazzale-prenestino/</link>
-      <description>Tracciato da 1,2 km voluto da Roma Capitale su progetto di Rsm</description>
-      <pubDate>Wed, 11 Nov 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
