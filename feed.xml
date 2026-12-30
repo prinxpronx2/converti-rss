@@ -8,7 +8,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>it</language>
-    <lastBuildDate>Tue, 29 Dec 2026 23:08:25 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 03:38:49 +0000</lastBuildDate>
     <item>
       <title>Atac Academy, arrivate 2.504 candidature per il nuovo bando autisti</title>
       <link>https://romamobilita.it/primo-piano/atac-in-servizio-i-primi-nove-conducenti-formati-direttamente-dallazienda/</link>
@@ -19,6 +19,12 @@
       <title>Metro B, in servizio il primo nuovo treno Hitachi</title>
       <link>https://romamobilita.it/primo-piano/metro-b-in-servizio-da-lunedi-il-primo-nuovo-treno-hitachi/</link>
       <description>Entro la fine del 2027 saranno operativi 9 convogli di ultima generazione</description>
+      <pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Notte del 31 dicembre: attive aree ZTL di Centro storico, Tridente e Trastevere</title>
+      <link>https://romamobilita.it/primo-piano/notte-del-31-dicembre-chiuse-aree-ztl-di-centro-storico-tridente-e-trastevere/</link>
+      <description>Leggi di più</description>
       <pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
@@ -40,7 +46,7 @@
       <pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>Per l’ultimo dell’anno festa-concerto al Circo Massimo. Metro attive sino alle 2,30 di notte</title>
+      <title>Per l’ultimo dell’anno festa-concerto al Circo Massimo. Metro in servizio fino alle 2,30 del mattino</title>
       <link>https://romamobilita.it/primo-piano/ultimo-dellanno-al-circo-massimo-dalle-21-la-festa-per-larrivo-del-2027-metro-in-servizio-sino-alle-2-30-di-notte/</link>
       <description>Il 31 dicembre orario lungo anche per tredici linee bus. Dalle 2,30 alle 8 in strada nMA, nMB/B1, nMC, nME</description>
       <pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
@@ -74,12 +80,6 @@
       <link>https://romamobilita.it/primo-piano/un-nuovo-ponte-sul-tevere-al-via-il-concorso-internazionale/</link>
       <description>Collegherà Magliana e Valco San Paolo. Gualtieri: "Un nuovo luogo di incontro e relazione con il Tevere"</description>
       <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Via Nola,  riaperto tratto viale Carlo Felice-Castrense</title>
-      <link>https://romamobilita.it/primo-piano/via-nola-riaperto-tratto-castrense-santa-croce-in-gerusalemme/</link>
-      <description>Per i lavori sulla rete idrica dell'Esquilino</description>
-      <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>Via Nola,  riaperto tratto viale Carlo Felice-Castrense</title>
