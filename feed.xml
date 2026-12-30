@@ -8,7 +8,37 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>it</language>
-    <lastBuildDate>Wed, 30 Dec 2026 03:38:49 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 11:35:10 +0000</lastBuildDate>
+    <item>
+      <title>Giovedì torna l’appuntamento con la “We Run Rome”, chiusure e deviazioni</title>
+      <link>https://romamobilita.it/primo-piano/giovedi-torna-lappuntamento-con-la-we-run-rome-chiusure-e-deviazioni/</link>
+      <description>Gara podistica con partenza a ritorno in viale delle Terme di Caracalla</description>
+      <pubDate>Wed, 30 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Tranvia Termini-Giardinetti-Tor Vergata e deposito Centocelle Est, firmato il contratto per progettazione ed esecuzione lavori</title>
+      <link>https://romamobilita.it/primo-piano/tranvia-termini-giardinetti-tor-vergata-e-deposito-centocelle-est-firmato-il-contratto-per-progettazione-ed-esecuzione-lavori/</link>
+      <description>La nuova linea tranviaria sostituirà e modernizzerà lo storico tracciato dell’ex ferrovia Roma-Giardinetti</description>
+      <pubDate>Wed, 30 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Notte del 31 dicembre: attivazione straordinaria delle Ztl di Centro, Tridente e Trastevere</title>
+      <link>https://romamobilita.it/primo-piano/notte-del-31-dicembre-chiuse-aree-ztl-di-centro-storico-tridente-e-trastevere/</link>
+      <description>Ecco cosa sapere</description>
+      <pubDate>Wed, 30 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>La mobilità per le festività, gli orari del trasporto pubblico</title>
+      <link>https://romamobilita.it/primo-piano/festivita-2026-il-piano-della-mobilita-sino-al-6-gennaio/</link>
+      <description>Una guida al servizio di bus, tram e metro</description>
+      <pubDate>Wed, 30 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Per l’ultimo dell’anno festa-concerto al Circo Massimo. Metro in servizio fino alle 2,30 di notte</title>
+      <link>https://romamobilita.it/primo-piano/ultimo-dellanno-al-circo-massimo-dalle-21-la-festa-per-larrivo-del-2027-metro-in-servizio-sino-alle-2-30-di-notte/</link>
+      <description>Il 31 dicembre orario lungo anche per tredici linee bus. Dalle 2,30 alle 8 in strada nMA, nMB/B1, nMC, nME</description>
+      <pubDate>Wed, 30 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
     <item>
       <title>Atac Academy, arrivate 2.504 candidature per il nuovo bando autisti</title>
       <link>https://romamobilita.it/primo-piano/atac-in-servizio-i-primi-nove-conducenti-formati-direttamente-dallazienda/</link>
@@ -19,18 +49,6 @@
       <title>Metro B, in servizio il primo nuovo treno Hitachi</title>
       <link>https://romamobilita.it/primo-piano/metro-b-in-servizio-da-lunedi-il-primo-nuovo-treno-hitachi/</link>
       <description>Entro la fine del 2027 saranno operativi 9 convogli di ultima generazione</description>
-      <pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Notte del 31 dicembre: attive aree ZTL di Centro storico, Tridente e Trastevere</title>
-      <link>https://romamobilita.it/primo-piano/notte-del-31-dicembre-chiuse-aree-ztl-di-centro-storico-tridente-e-trastevere/</link>
-      <description>Leggi di più</description>
-      <pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>La mobilità per le festività, gli orari del trasporto pubblico</title>
-      <link>https://romamobilita.it/primo-piano/festivita-2026-il-piano-della-mobilita-sino-al-6-gennaio/</link>
-      <description>Una guida al servizio di bus, tram e metro</description>
       <pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
@@ -46,12 +64,6 @@
       <pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>Per l’ultimo dell’anno festa-concerto al Circo Massimo. Metro in servizio fino alle 2,30 del mattino</title>
-      <link>https://romamobilita.it/primo-piano/ultimo-dellanno-al-circo-massimo-dalle-21-la-festa-per-larrivo-del-2027-metro-in-servizio-sino-alle-2-30-di-notte/</link>
-      <description>Il 31 dicembre orario lungo anche per tredici linee bus. Dalle 2,30 alle 8 in strada nMA, nMB/B1, nMC, nME</description>
-      <pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
       <title>Monopattini e biciclette, istituita commissione su sicurezza stradale</title>
       <link>https://romamobilita.it/primo-piano/monopattini-e-biciclette-istituita-commissione-su-sicurezza-stradale/</link>
       <description>Entro 90 giorni una relazione pubblica con l'analisi dei rischi</description>
@@ -64,15 +76,15 @@
       <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>Atac, riapertura parziale per il parcheggio di Arco di Travertino</title>
-      <link>https://romamobilita.it/primo-piano/atac-riapre-il-parcheggio-di-arco-di-travertino/</link>
-      <description>La struttura sarà dotata complessivamente di 524 posti auto</description>
-      <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
       <title>Tor Bella Monaca, partiti i lavori per la riqualificazione di via dell’Archeologia</title>
       <link>https://romamobilita.it/primo-piano/tor-bella-monaca-partiti-i-lavori-per-la-riqualificazione-di-via-dellarcheologia/</link>
       <description>Tra gli obiettivi dell'intervento, la sicurezza stradale</description>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Atac, riapertura parziale per il parcheggio di Arco di Travertino</title>
+      <link>https://romamobilita.it/primo-piano/atac-riapre-il-parcheggio-di-arco-di-travertino/</link>
+      <description>La struttura sarà dotata complessivamente di 524 posti auto</description>
       <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
@@ -80,12 +92,6 @@
       <link>https://romamobilita.it/primo-piano/un-nuovo-ponte-sul-tevere-al-via-il-concorso-internazionale/</link>
       <description>Collegherà Magliana e Valco San Paolo. Gualtieri: "Un nuovo luogo di incontro e relazione con il Tevere"</description>
       <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Via Nola,  riaperto tratto viale Carlo Felice-Castrense</title>
-      <link>https://romamobilita.it/primo-piano/via-nola-riaperto-tratto-castrense-santa-croce-in-gerusalemme/</link>
-      <description>Per i lavori sulla rete idrica dell'Esquilino</description>
-      <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>Centro storico, dalla Giunta ok alla pedonalizzazione di piazza Mignanelli</title>
@@ -218,12 +224,6 @@
       <link>https://romamobilita.it/primo-piano/rete-tram-da-23-novembre-ripreso-il-servizio-tra-porta-maggiore-e-valle-giulia/</link>
       <description>La linea 3 viaggia su rotaia lungo l'intero percorso. Parziale ripristino per la 19</description>
       <pubDate>Tue, 24 Nov 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Attraversamenti pedonali luminosi, nuovi impianti entro dicembre</title>
-      <link>https://romamobilita.it/primo-piano/attraversamenti-pedonali-luminosi-nuovi-impianti-entro-dicembre/</link>
-      <description>Programma di potenziamento in tutti i municipi della città</description>
-      <pubDate>Mon, 23 Nov 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
