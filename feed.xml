@@ -8,7 +8,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>it</language>
-    <lastBuildDate>Wed, 30 Dec 2026 19:05:26 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 00:34:27 +0000</lastBuildDate>
     <item>
       <title>Giovedì torna l’appuntamento con la “We Run Rome”, chiusure e deviazioni</title>
       <link>https://romamobilita.it/primo-piano/giovedi-torna-lappuntamento-con-la-we-run-rome-chiusure-e-deviazioni/</link>
@@ -124,12 +124,6 @@
       <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>Clicbus, a regime il servizio a chiamata. Modifiche su nove linee ordinarie</title>
-      <link>https://romamobilita.it/primo-piano/clicbus-entra-a-regime-dal-14-dicembre-novita-su-nove-linee/</link>
-      <description>Tutti i cambiamenti in vigore</description>
-      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
       <title>Clima, a Roma il voto massimo per l’impegno ambientale</title>
       <link>https://romamobilita.it/primo-piano/clima-a-roma-il-voto-massimo-per-limpegno-ambientale/</link>
       <description>Valutazione "A" per il 2026 dal Carbon Disclosure Project. Insieme con quattro capitali europee e unica città italiana</description>
@@ -184,18 +178,6 @@
       <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>Commissione Mobilità, tempo di bilanci: dalle ciclabili alle Ztl</title>
-      <link>https://romamobilita.it/primo-piano/un-anno-di-commissione-mobilita-il-lavoro-svolto-e-le-prosettive-future/</link>
-      <description>Il punto nel corso del convegno "MobilitiAmo Roma"</description>
-      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Metro B, il primo nuovo treno sui binari tra il 22 e il 23 dicembre</title>
-      <link>https://romamobilita.it/primo-piano/metro-b-il-primo-nuovo-treno-sui-binari-tra-il-22-e-il-23-dicembre/</link>
-      <description>Il sindaco Gualtieri: "Acquistati 36 convogli, 9 già arrivati e in collaudo"</description>
-      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
       <title>Pineta Sacchetti, la pista ciclabile sarà modificata: lavori al via entro l’estate 2027</title>
       <link>https://romamobilita.it/primo-piano/pineta-sacchetti-la-pista-ciclabile-sara-modificata-lavori-al-via-entro-lestate-2027/</link>
       <description>Le novità illustrate durante la seduta delle Commissioni Lavori Pubblici e Mobilità</description>
@@ -208,12 +190,6 @@
       <pubDate>Fri, 27 Nov 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>Mobilità sharing, prosegue la crescita dei noleggi di bici e monopattini</title>
-      <link>https://romamobilita.it/primo-piano/mobilita-sharing-prosegue-la-crescita-dei-noleggi-di-bici-e-monopattini/</link>
-      <description>I dati illustrati a Rimini nel corso del convegno IBE Intermobility Future Ways</description>
-      <pubDate>Wed, 25 Nov 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
       <title>Nuove preferenziali, Metro D, tram Togliatti, Tva e ciclabili: il Campidoglio accelera sulla mobilità sostenibile</title>
       <link>https://romamobilita.it/primo-piano/nuove-preferenziali-metro-d-tram-togliatti-e-tvail-campidoglio-accelera-sulla-mobilita-sostenibile/</link>
       <description>L'assessore Patané fa il punto sui vari progetti</description>
@@ -224,6 +200,30 @@
       <link>https://romamobilita.it/primo-piano/rete-tram-da-23-novembre-ripreso-il-servizio-tra-porta-maggiore-e-valle-giulia/</link>
       <description>La linea 3 viaggia su rotaia lungo l'intero percorso. Parziale ripristino per la 19</description>
       <pubDate>Tue, 24 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Attraversamenti pedonali luminosi, nuovi impianti entro dicembre</title>
+      <link>https://romamobilita.it/primo-piano/attraversamenti-pedonali-luminosi-nuovi-impianti-entro-dicembre/</link>
+      <description>Programma di potenziamento in tutti i municipi della città</description>
+      <pubDate>Mon, 23 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Stazione Trastevere, aperto il nuovo accesso</title>
+      <link>https://romamobilita.it/primo-piano/stazione-trastevere-aperto-il-nuovo-accesso/</link>
+      <description>Ingresso sul lato Marconi-Portuense e un secondo sottopasso pedonale. La stazione ricuce i quartieri Gianicolense e Marconi</description>
+      <pubDate>Wed, 18 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>La stazione Colosseo Metro C premiata a “In/Architettura 2026”</title>
+      <link>https://romamobilita.it/primo-piano/stazione-colosseo-metro-c-premiata-a-in-architettura-2026/</link>
+      <description>Gualtieri: "Riconoscimento anche a un metodo di lavoro"</description>
+      <pubDate>Fri, 13 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Manutenzioni stradali, il cronoprogramma degli interventi di Risorse per Roma</title>
+      <link>https://romamobilita.it/primo-piano/manutenzioni-stradali-il-cronoprogramma-degli-interventi-di-risorse-per-roma/</link>
+      <description>Cantieri in tutti i Municipi</description>
+      <pubDate>Thu, 12 Nov 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
